@@ -1,14 +1,11 @@
 [
   {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
+    "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "com.multiorder.app",
-      "sha256_cert_fingerprints": [
-        "4D:51:B3:41:C1:12:B0:19:E2:D1:25:06:FE:A9:30:31:AA:A5:2D:F3:8C:15:82:08:53:1A:2C:59:6A:CE:C4:6E"
-      ]
+      "sha256_cert_fingerprints":
+        ["08:08:45:C8:C8:F2:DB:AA:27:B5:32:E4:2E:F3:E8:54:7A:6C:18:08:A7:A2:75:D0:FA:09:4B:FB:5D:45:BE:6A"]
     }
   }
 ]
